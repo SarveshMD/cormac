@@ -1,0 +1,6 @@
+{
+  "service": "url-shortener",
+  "port": 8080,
+  "storage": "memory",
+  "cacheTtlSeconds": 60
+}
