@@ -1,6 +1,7 @@
 {
   "service": "url-shortener",
-  "port": 8080,
-  "storage": "memory",
+  "port": 9000,
+  "storage": "memory-lru",
+  "maxConnections": 50,
   "cacheTtlSeconds": 60
 }
