@@ -1,6 +1,7 @@
 {
   "service": "url-shortener",
-  "port": 8080,
   "storage": "redis",
-  "cacheTtlSeconds": 300
+  "cacheTtlSeconds": 300,
+  "port": 9000,
+  "maxConnections": 50
 }
