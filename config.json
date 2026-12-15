@@ -3,5 +3,7 @@
   "storage": "redis",
   "cacheTtlSeconds": 300,
   "port": 9000,
-  "maxConnections": 50
+  "maxConnections": 50,
+  "rateLimitPerMin": 60,
+  "timeoutMs": 2000
 }
