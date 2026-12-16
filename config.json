@@ -1,9 +1,17 @@
 {
   "service": "url-shortener",
   "storage": "redis",
+  "$semantics": {
+    "$add": "cocoa",
+    "$remove": "sugar"
+  },
   "cacheTtlSeconds": 300,
   "port": 9000,
   "maxConnections": 50,
   "timeoutMs": 2000,
-  "rateLimitPerMin": 120
+  "rateLimitPerMin": 120,
+  "$schema": {
+    "$add": null,
+    "$delete": null
+  }
 }

@@ -5,3 +5,6 @@ def record_request() -> None:
 
 def get_metrics_summary() -> dict[str, int]:
     return dict(METRICS)
+
+def delete_metrics() -> None:
+    METRICS["requests_total"] = 0
